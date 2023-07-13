@@ -1,0 +1,1 @@
+* [Gene Expression Transcriptomics Primer from 2017](https://figshare.com/articles/presentation/Gene_Expression_Transcriptomics_Primer_2017/14685567)
