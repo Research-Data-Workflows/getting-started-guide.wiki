@@ -1,5 +1,5 @@
 * Genomics
-* Transcriptomics
+* [Transcriptomics](Transcriptomics)
 * Spatial omics
 * Proteomics
 * cryo-EM
